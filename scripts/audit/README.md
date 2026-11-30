@@ -1,6 +1,6 @@
 # Benchmark noise audit
 
-Code for the follow-up study "How many independent queries does your retrieval benchmark have?". It measures how much
+Code for the follow-up study "How Much of a Retrieval Gain Is Noise?". It measures how much
 of a retrieval improvement can be noise, from three sources:
 - clustered queries (several captions or paraphrases per item);
 - small test sets;
