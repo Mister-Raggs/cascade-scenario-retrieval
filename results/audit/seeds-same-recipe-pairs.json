@@ -1,0 +1,24 @@
+{
+  "flickr": {
+    "pairs": 135,
+    "mde_naive_median": 1.175368237319122,
+    "mde_cluster_median": 1.3506123625058946,
+    "se_ratio_median": 1.150990827357996,
+    "icc_diff_median": 0.0811734594699669,
+    "naive_sig_rate": 0.08148148148148149,
+    "cluster_sig_rate": 0.05925925925925926,
+    "abs_gap_median": 0.26,
+    "abs_gap_max": 1.46
+  },
+  "coco": {
+    "pairs": 135,
+    "mde_naive_median": 0.5612022223289408,
+    "mde_cluster_median": 0.6635134764465639,
+    "se_ratio_median": 1.185402880325701,
+    "icc_diff_median": 0.10129290964519498,
+    "naive_sig_rate": 0.08148148148148149,
+    "cluster_sig_rate": 0.037037037037037035,
+    "abs_gap_median": 0.1759296281487405,
+    "abs_gap_max": 0.5677728908436626
+  }
+}

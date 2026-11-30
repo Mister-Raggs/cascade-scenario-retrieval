@@ -1,0 +1,190 @@
+{
+  "kind": "CASCADE paraphrase-clustering power audit",
+  "clips": 1549,
+  "bootstrap": 2000,
+  "seed": 0,
+  "splits": {
+    "val": {
+      "queries_total": 3108,
+      "scenarios_total": 298,
+      "queries_scored": 3108,
+      "scenarios_scored": 298,
+      "cluster_size": {
+        "mean": 10.429530201342281,
+        "weighted_mean": 10.945302445302445,
+        "max": 11,
+        "singletons": 17
+      },
+      "systems": {
+        "pooled": {
+          "mean_rp": 0.09560217541072681,
+          "icc": 0.956888521689663,
+          "design_effect": 10.516545754642047,
+          "effective_n": 295.53430113952726
+        },
+        "win-mean": {
+          "mean_rp": 0.09970881475967329,
+          "icc": 0.96378864840523,
+          "design_effect": 10.585169601739274,
+          "effective_n": 293.61834688877514
+        },
+        "win-max": {
+          "mean_rp": 0.08524750669188867,
+          "icc": 0.946557772460531,
+          "design_effect": 10.413803329071754,
+          "effective_n": 298.45003806856363
+        }
+      },
+      "differences": {
+        "win-max - pooled": {
+          "mean": -0.010354668718838141,
+          "icc": 0.7759604410550541,
+          "design_effect": 8.717161271882794,
+          "se_naive": 0.0013822014197737203,
+          "se_cluster": 0.004089963067505104,
+          "se_scenario_bootstrap": 0.00406459745626808,
+          "se_ratio": 2.940669426409281,
+          "mde_naive": 0.003870163975366417,
+          "mde_cluster": 0.011380872877550624,
+          "dev_like_64": {
+            "mde": 0.024223258887190277,
+            "sign_flip_rate": 0.0955,
+            "observed_range_5_95": [
+              -0.024066324390099217,
+              0.0024857776925055123
+            ]
+          }
+        },
+        "win-mean - pooled": {
+          "mean": 0.004106639348946475,
+          "icc": 0.766390511058522,
+          "design_effect": 8.621985423686908,
+          "se_naive": 0.001286432975501981,
+          "se_cluster": 0.0037836343714648868,
+          "se_scenario_bootstrap": 0.0036689381562988125,
+          "se_ratio": 2.852024338747342,
+          "mde_naive": 0.0036020123314055466,
+          "mde_cluster": 0.010273026837636675,
+          "dev_like_64": {
+            "mde": 0.022348963777945857,
+            "sign_flip_rate": 0.298,
+            "observed_range_5_95": [
+              -0.007918968099974675,
+              0.016222999532855543
+            ]
+          }
+        },
+        "win-max - win-mean": {
+          "mean": -0.014461308067784614,
+          "icc": 0.7478318045643075,
+          "design_effect": 8.437413474608348,
+          "se_naive": 0.001255089365600434,
+          "se_cluster": 0.003657921640678035,
+          "se_scenario_bootstrap": 0.0036517512938135112,
+          "se_ratio": 2.909554804542954,
+          "mde_naive": 0.003514250223681215,
+          "mde_cluster": 0.010224903622677832,
+          "dev_like_64": {
+            "mde": 0.021869590228692184,
+            "sign_flip_rate": 0.015,
+            "observed_range_5_95": [
+              -0.025998395543647166,
+              -0.003345373687984157
+            ]
+          }
+        }
+      }
+    },
+    "train": {
+      "queries_total": 7454,
+      "scenarios_total": 711,
+      "queries_scored": 7454,
+      "scenarios_scored": 711,
+      "cluster_size": {
+        "mean": 10.483825597749648,
+        "weighted_mean": 11.04373490743225,
+        "max": 22,
+        "singletons": 40
+      },
+      "systems": {
+        "pooled": {
+          "mean_rp": 0.1126182418202194,
+          "icc": 0.9513427336364859,
+          "design_effect": 10.555034222756795,
+          "effective_n": 706.2033000261691
+        },
+        "win-mean": {
+          "mean_rp": 0.1252129599833144,
+          "icc": 0.9550359832964436,
+          "design_effect": 10.592128243288375,
+          "effective_n": 703.7301502389921
+        },
+        "win-max": {
+          "mean_rp": 0.10530148109213594,
+          "icc": 0.9545350943026266,
+          "design_effect": 10.587097447016426,
+          "effective_n": 704.0645500151346
+        }
+      },
+      "differences": {
+        "win-max - pooled": {
+          "mean": -0.0073167607280834575,
+          "icc": 0.7644742739816679,
+          "design_effect": 8.678176951423605,
+          "se_naive": 0.0009031903801265712,
+          "se_cluster": 0.0026442972081211482,
+          "se_scenario_bootstrap": 0.0026767327898337486,
+          "se_ratio": 2.9636418287123885,
+          "mde_naive": 0.002528933064354399,
+          "mde_cluster": 0.007494851811534495,
+          "dev_like_64": {
+            "mde": 0.024382641037633785,
+            "sign_flip_rate": 0.198,
+            "observed_range_5_95": [
+              -0.020762208672689488,
+              0.006492089318373499
+            ]
+          }
+        },
+        "win-mean - pooled": {
+          "mean": 0.012594718163094982,
+          "icc": 0.7468950954007414,
+          "design_effect": 8.501616341866367,
+          "se_naive": 0.0008903893975253468,
+          "se_cluster": 0.00258914048503129,
+          "se_scenario_bootstrap": 0.002639117536187662,
+          "se_ratio": 2.964003775789046,
+          "mde_naive": 0.002493090313070971,
+          "mde_cluster": 0.007389529101325453,
+          "dev_like_64": {
+            "mde": 0.02395019183476432,
+            "sign_flip_rate": 0.0565,
+            "observed_range_5_95": [
+              -0.0006508312857647266,
+              0.02621434657211543
+            ]
+          }
+        },
+        "win-max - win-mean": {
+          "mean": -0.01991147889117844,
+          "icc": 0.7432489149362164,
+          "design_effect": 8.46499507185602,
+          "se_naive": 0.0008843318508134973,
+          "se_cluster": 0.0025624289552050486,
+          "se_scenario_bootstrap": 0.0025406919252281258,
+          "se_ratio": 2.873007370356436,
+          "mde_naive": 0.0024761291822777923,
+          "mde_cluster": 0.007113937390638751,
+          "dev_like_64": {
+            "mde": 0.023648894311118707,
+            "sign_flip_rate": 0.007,
+            "observed_range_5_95": [
+              -0.03278615875068998,
+              -0.006198336647877251
+            ]
+          }
+        }
+      }
+    }
+  }
+}

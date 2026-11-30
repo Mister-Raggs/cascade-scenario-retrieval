@@ -44,6 +44,8 @@ scripts/    research code behind the reported results: adapter training (vlm_ato
 configs/    the experiment plans behind the final recipe (adapters in entry4/ and entry5/)
 tests/      unit tests (synthetic fixtures only)
 docs/       method and results
+scripts/audit/  follow-up study: how much of a retrieval gain is noise (clustered queries, test-set power, seeds)
+results/audit/  its summary results
 ```
 
 Each research script states its evaluation rule in its docstring; rules were fixed before results were seen.
