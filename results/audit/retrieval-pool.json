@@ -1,0 +1,2436 @@
+{
+  "flickr": {
+    "images": 1000,
+    "captions": 5000,
+    "models": 16,
+    "pairs": {
+      "ViT-B-16-SigLIP2__webli vs ViT-B-16-SigLIP__webli": {
+        "diff": 4.54,
+        "se_fixed": 0.6047761190342706,
+        "se_resampled": 0.6294353604316711,
+        "ratio": 1.0407741652179938,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 1.6933731332959576,
+        "mde_resampled": 1.762419009208679
+      },
+      "ViT-B-16-SigLIP2__webli vs ViT-B-16-quickgelu__metaclip_fullcc": {
+        "diff": 8.44,
+        "se_fixed": 0.7571920098229641,
+        "se_resampled": 0.7543855309486389,
+        "ratio": 0.9962935704049738,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 2.1201376275042993,
+        "mde_resampled": 2.1122794866561887
+      },
+      "ViT-B-16-SigLIP2__webli vs ViT-B-16__datacomp_xl_s13b_b90k": {
+        "diff": 11.56,
+        "se_fixed": 0.8073525984464397,
+        "se_resampled": 0.8116551637649536,
+        "ratio": 1.0053292270648453,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 2.260587275650031,
+        "mde_resampled": 2.27263445854187
+      },
+      "ViT-B-16-SigLIP2__webli vs ViT-B-16__dfn2b": {
+        "diff": 10.06,
+        "se_fixed": 0.7963859809355202,
+        "se_resampled": 0.7727534174919128,
+        "ratio": 0.9703252392566655,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 2.229880746619456,
+        "mde_resampled": 2.163709568977356
+      },
+      "ViT-B-16-SigLIP2__webli vs ViT-B-16__laion2b_s34b_b88k": {
+        "diff": 9.38,
+        "se_fixed": 0.7392984256456673,
+        "se_resampled": 0.7415278553962708,
+        "ratio": 1.003015601918341,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 2.0700355918078683,
+        "mde_resampled": 2.076277995109558
+      },
+      "ViT-B-16-SigLIP2__webli vs ViT-B-16__laion400m_e31": {
+        "diff": 13.44,
+        "se_fixed": 0.8338235194941802,
+        "se_resampled": 0.8357535004615784,
+        "ratio": 1.0023146156498068,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 2.3347058545837043,
+        "mde_resampled": 2.340109801292419
+      },
+      "ViT-B-16-SigLIP2__webli vs ViT-B-16__laion400m_e32": {
+        "diff": 13.52,
+        "se_fixed": 0.8334892346661139,
+        "se_resampled": 0.8385826945304871,
+        "ratio": 1.0061110085799891,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 2.3337698570651186,
+        "mde_resampled": 2.3480315446853637
+      },
+      "ViT-B-16-SigLIP2__webli vs ViT-B-16__openai": {
+        "diff": 19.96,
+        "se_fixed": 0.98395455513279,
+        "se_resampled": 0.9545629024505615,
+        "ratio": 0.9701290547120218,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 2.755072754371812,
+        "mde_resampled": 2.672776126861572
+      },
+      "ViT-B-16-SigLIP2__webli vs ViT-B-32__laion2b_e16": {
+        "diff": 12.78,
+        "se_fixed": 0.8193551994971063,
+        "se_resampled": 0.8042474985122681,
+        "ratio": 0.9815614754210251,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 2.2941945585918977,
+        "mde_resampled": 2.2518929958343503
+      },
+      "ViT-B-16-SigLIP2__webli vs ViT-B-32__laion2b_s34b_b79k": {
+        "diff": 12.42,
+        "se_fixed": 0.8239068044520705,
+        "se_resampled": 0.8645938038825989,
+        "ratio": 1.0493830117807885,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 2.3069390524657973,
+        "mde_resampled": 2.4208626508712765
+      },
+      "ViT-B-16-SigLIP2__webli vs ViT-B-32__laion400m_e31": {
+        "diff": 19.44,
+        "se_fixed": 0.9250633179097214,
+        "se_resampled": 0.9224511981010437,
+        "ratio": 0.9971762799820232,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 2.5901772901472198,
+        "mde_resampled": 2.5828633546829223
+      },
+      "ViT-B-16-SigLIP2__webli vs ViT-B-32__laion400m_e32": {
+        "diff": 19.54,
+        "se_fixed": 0.9300824981975812,
+        "se_resampled": 0.9371230006217957,
+        "ratio": 1.0075697612178043,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 2.604230994953227,
+        "mde_resampled": 2.623944401741028
+      },
+      "ViT-B-16-SigLIP2__webli vs ViT-B-32__openai": {
+        "diff": 21.34,
+        "se_fixed": 0.9509514754753309,
+        "se_resampled": 0.983776867389679,
+        "ratio": 1.0345184720365888,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 2.6626641313309265,
+        "mde_resampled": 2.7545752286911007
+      },
+      "ViT-B-16-SigLIP2__webli vs ViT-L-14__datacomp_xl_s13b_b90k": {
+        "diff": 5.76,
+        "se_fixed": 0.7403854202849828,
+        "se_resampled": 0.7297370433807373,
+        "ratio": 0.9856177922842582,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 2.0730791767979517,
+        "mde_resampled": 2.0432637214660643
+      },
+      "ViT-B-16-SigLIP2__webli vs ViT-L-14__openai": {
+        "diff": 14.72,
+        "se_fixed": 0.9836102323019464,
+        "se_resampled": 0.9220567345619202,
+        "ratio": 0.937420844437565,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 2.75410865044545,
+        "mde_resampled": 2.5817588567733765
+      },
+      "ViT-B-16-SigLIP__webli vs ViT-B-16-quickgelu__metaclip_fullcc": {
+        "diff": 3.9,
+        "se_fixed": 0.789058054019229,
+        "se_resampled": 0.7710356712341309,
+        "ratio": 0.9771596238156401,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 2.2093625512538413,
+        "mde_resampled": 2.158899879455566
+      },
+      "ViT-B-16-SigLIP__webli vs ViT-B-16__datacomp_xl_s13b_b90k": {
+        "diff": 7.02,
+        "se_fixed": 0.8073235852936365,
+        "se_resampled": 0.8111249804496765,
+        "ratio": 1.0047086387977349,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 2.260506038822182,
+        "mde_resampled": 2.271149945259094
+      },
+      "ViT-B-16-SigLIP__webli vs ViT-B-16__dfn2b": {
+        "diff": 5.52,
+        "se_fixed": 0.8088162855579653,
+        "se_resampled": 0.7613304257392883,
+        "ratio": 0.9412896838669382,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 2.2646855995623025,
+        "mde_resampled": 2.1317251920700073
+      },
+      "ViT-B-16-SigLIP__webli vs ViT-B-16__laion2b_s34b_b88k": {
+        "diff": 4.84,
+        "se_fixed": 0.7743216217916002,
+        "se_resampled": 0.7363467216491699,
+        "ratio": 0.9509572003755168,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 2.1681005410164804,
+        "mde_resampled": 2.0617708206176757
+      },
+      "ViT-B-16-SigLIP__webli vs ViT-B-16__laion400m_e31": {
+        "diff": 8.9,
+        "se_fixed": 0.819916009273061,
+        "se_resampled": 0.8243796229362488,
+        "ratio": 1.0054439889119196,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 2.2957648259645707,
+        "mde_resampled": 2.3082629442214966
+      },
+      "ViT-B-16-SigLIP__webli vs ViT-B-16__laion400m_e32": {
+        "diff": 8.98,
+        "se_fixed": 0.8214830700838783,
+        "se_resampled": 0.8368367552757263,
+        "ratio": 1.0186902028185199,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 2.300152596234859,
+        "mde_resampled": 2.3431429147720335
+      },
+      "ViT-B-16-SigLIP__webli vs ViT-B-16__openai": {
+        "diff": 15.42,
+        "se_fixed": 0.9945917819954136,
+        "se_resampled": 0.944032609462738,
+        "ratio": 0.9491659056027584,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 2.784856989587158,
+        "mde_resampled": 2.6432913064956662
+      },
+      "ViT-B-16-SigLIP__webli vs ViT-B-32__laion2b_e16": {
+        "diff": 8.24,
+        "se_fixed": 0.7873514604814819,
+        "se_resampled": 0.7862417697906494,
+        "ratio": 0.9985906031213128,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 2.204584089348149,
+        "mde_resampled": 2.2014769554138183
+      },
+      "ViT-B-16-SigLIP__webli vs ViT-B-32__laion2b_s34b_b79k": {
+        "diff": 7.88,
+        "se_fixed": 0.8060740383831719,
+        "se_resampled": 0.810485303401947,
+        "ratio": 1.0054725308206467,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 2.257007307472881,
+        "mde_resampled": 2.2693588495254513
+      },
+      "ViT-B-16-SigLIP__webli vs ViT-B-32__laion400m_e31": {
+        "diff": 14.9,
+        "se_fixed": 0.9165315215692421,
+        "se_resampled": 0.9033860564231873,
+        "ratio": 0.9856573780206186,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 2.5662882603938777,
+        "mde_resampled": 2.5294809579849242
+      },
+      "ViT-B-16-SigLIP__webli vs ViT-B-32__laion400m_e32": {
+        "diff": 15.0,
+        "se_fixed": 0.9120481521453963,
+        "se_resampled": 0.9051206111907959,
+        "ratio": 0.9924044131460551,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 2.5537348260071093,
+        "mde_resampled": 2.5343377113342282
+      },
+      "ViT-B-16-SigLIP__webli vs ViT-B-32__openai": {
+        "diff": 16.8,
+        "se_fixed": 0.9584772708200642,
+        "se_resampled": 0.9586132168769836,
+        "ratio": 1.0001418354519802,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 2.6837363582961795,
+        "mde_resampled": 2.684117007255554
+      },
+      "ViT-B-16-SigLIP__webli vs ViT-L-14__datacomp_xl_s13b_b90k": {
+        "diff": 1.22,
+        "se_fixed": 0.8170551873522248,
+        "se_resampled": 0.7708279490470886,
+        "ratio": 0.9434221347337116,
+        "sig_fixed": false,
+        "sig_resampled": false,
+        "mde_fixed": 2.287754524586229,
+        "mde_resampled": 2.158318257331848
+      },
+      "ViT-B-16-SigLIP__webli vs ViT-L-14__openai": {
+        "diff": 10.18,
+        "se_fixed": 1.0120236122698876,
+        "se_resampled": 0.9357132315635681,
+        "ratio": 0.9245962448097813,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 2.833666114355685,
+        "mde_resampled": 2.6199970483779906
+      },
+      "ViT-B-16-quickgelu__metaclip_fullcc vs ViT-B-16__datacomp_xl_s13b_b90k": {
+        "diff": 3.12,
+        "se_fixed": 0.7394676547438789,
+        "se_resampled": 0.71523517370224,
+        "ratio": 0.967229829612991,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 2.0705094332828606,
+        "mde_resampled": 2.002658486366272
+      },
+      "ViT-B-16-quickgelu__metaclip_fullcc vs ViT-B-16__dfn2b": {
+        "diff": 1.62,
+        "se_fixed": 0.7423790990637646,
+        "se_resampled": 0.7656199932098389,
+        "ratio": 1.0313059650728098,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 2.078661477378541,
+        "mde_resampled": 2.1437359809875485
+      },
+      "ViT-B-16-quickgelu__metaclip_fullcc vs ViT-B-16__laion2b_s34b_b88k": {
+        "diff": 0.94,
+        "se_fixed": 0.7071183892506377,
+        "se_resampled": 0.7091953158378601,
+        "ratio": 1.0029371695303009,
+        "sig_fixed": false,
+        "sig_resampled": false,
+        "mde_fixed": 1.9799314899017855,
+        "mde_resampled": 1.9857468843460082
+      },
+      "ViT-B-16-quickgelu__metaclip_fullcc vs ViT-B-16__laion400m_e31": {
+        "diff": 5.0,
+        "se_fixed": 0.7830793147652498,
+        "se_resampled": 0.7793641686439514,
+        "ratio": 0.9952557218007831,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 2.1926220813426993,
+        "mde_resampled": 2.182219672203064
+      },
+      "ViT-B-16-quickgelu__metaclip_fullcc vs ViT-B-16__laion400m_e32": {
+        "diff": 5.08,
+        "se_fixed": 0.7851178319271637,
+        "se_resampled": 0.7872805595397949,
+        "ratio": 1.002754653536938,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 2.198329929396058,
+        "mde_resampled": 2.2043855667114256
+      },
+      "ViT-B-16-quickgelu__metaclip_fullcc vs ViT-B-16__openai": {
+        "diff": 11.52,
+        "se_fixed": 0.9235488847605972,
+        "se_resampled": 0.9386239647865295,
+        "ratio": 1.0163229908829787,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 2.585936877329672,
+        "mde_resampled": 2.6281471014022824
+      },
+      "ViT-B-16-quickgelu__metaclip_fullcc vs ViT-B-32__laion2b_e16": {
+        "diff": 4.34,
+        "se_fixed": 0.7831843830017154,
+        "se_resampled": 0.7969939708709717,
+        "ratio": 1.017632613939936,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 2.192916272404803,
+        "mde_resampled": 2.2315831184387207
+      },
+      "ViT-B-16-quickgelu__metaclip_fullcc vs ViT-B-32__laion2b_s34b_b79k": {
+        "diff": 3.98,
+        "se_fixed": 0.7768932765593759,
+        "se_resampled": 0.8265103101730347,
+        "ratio": 1.0638659583120573,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 2.1753011743662523,
+        "mde_resampled": 2.3142288684844967
+      },
+      "ViT-B-16-quickgelu__metaclip_fullcc vs ViT-B-32__laion400m_e31": {
+        "diff": 11.0,
+        "se_fixed": 0.8661120886756806,
+        "se_resampled": 0.9017916321754456,
+        "ratio": 1.0411950646645753,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 2.4251138482919052,
+        "mde_resampled": 2.5250165700912475
+      },
+      "ViT-B-16-quickgelu__metaclip_fullcc vs ViT-B-32__laion400m_e32": {
+        "diff": 11.1,
+        "se_fixed": 0.8622839054125583,
+        "se_resampled": 0.8985809683799744,
+        "ratio": 1.042094097709095,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 2.4143949351551632,
+        "mde_resampled": 2.516026711463928
+      },
+      "ViT-B-16-quickgelu__metaclip_fullcc vs ViT-B-32__openai": {
+        "diff": 12.9,
+        "se_fixed": 0.9057650967057687,
+        "se_resampled": 0.9572983980178833,
+        "ratio": 1.0568947749251314,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 2.536142270776152,
+        "mde_resampled": 2.680435514450073
+      },
+      "ViT-B-16-quickgelu__metaclip_fullcc vs ViT-L-14__datacomp_xl_s13b_b90k": {
+        "diff": -2.68,
+        "se_fixed": 0.7749956246445642,
+        "se_resampled": 0.7739803194999695,
+        "ratio": 0.9986899214494787,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 2.1699877490047794,
+        "mde_resampled": 2.1671448945999146
+      },
+      "ViT-B-16-quickgelu__metaclip_fullcc vs ViT-L-14__openai": {
+        "diff": 6.28,
+        "se_fixed": 0.9320033423921991,
+        "se_resampled": 0.9159841537475586,
+        "ratio": 0.9828120909915156,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 2.6096093586981572,
+        "mde_resampled": 2.564755630493164
+      },
+      "ViT-B-16__datacomp_xl_s13b_b90k vs ViT-B-16__dfn2b": {
+        "diff": -1.5,
+        "se_fixed": 0.717959236632182,
+        "se_resampled": 0.7254791259765625,
+        "ratio": 1.010473978132317,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 2.010285862570109,
+        "mde_resampled": 2.031341552734375
+      },
+      "ViT-B-16__datacomp_xl_s13b_b90k vs ViT-B-16__laion2b_s34b_b88k": {
+        "diff": -2.18,
+        "se_fixed": 0.6688010876896768,
+        "se_resampled": 0.7082454562187195,
+        "ratio": 1.0589777278402766,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 1.872643045531095,
+        "mde_resampled": 1.9830872774124144
+      },
+      "ViT-B-16__datacomp_xl_s13b_b90k vs ViT-B-16__laion400m_e31": {
+        "diff": 1.88,
+        "se_fixed": 0.7711421790177607,
+        "se_resampled": 0.7607317566871643,
+        "ratio": 0.9864999962213756,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 2.15919810124973,
+        "mde_resampled": 2.13004891872406
+      },
+      "ViT-B-16__datacomp_xl_s13b_b90k vs ViT-B-16__laion400m_e32": {
+        "diff": 1.96,
+        "se_fixed": 0.7756029654146249,
+        "se_resampled": 0.7730973958969116,
+        "ratio": 0.996769520451261,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 2.1716883031609497,
+        "mde_resampled": 2.164672708511352
+      },
+      "ViT-B-16__datacomp_xl_s13b_b90k vs ViT-B-16__openai": {
+        "diff": 8.4,
+        "se_fixed": 0.9541228172255134,
+        "se_resampled": 0.9312825798988342,
+        "ratio": 0.9760615332593175,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 2.6715438882314375,
+        "mde_resampled": 2.6075912237167356
+      },
+      "ViT-B-16__datacomp_xl_s13b_b90k vs ViT-B-32__laion2b_e16": {
+        "diff": 1.22,
+        "se_fixed": 0.7680504550493421,
+        "se_resampled": 0.7827154397964478,
+        "ratio": 1.0190937778250044,
+        "sig_fixed": false,
+        "sig_resampled": false,
+        "mde_fixed": 2.1505412741381575,
+        "mde_resampled": 2.1916032314300535
+      },
+      "ViT-B-16__datacomp_xl_s13b_b90k vs ViT-B-32__laion2b_s34b_b79k": {
+        "diff": 0.86,
+        "se_fixed": 0.7596298028891688,
+        "se_resampled": 0.8114835023880005,
+        "ratio": 1.0682618023958668,
+        "sig_fixed": false,
+        "sig_resampled": false,
+        "mde_fixed": 2.1269634480896724,
+        "mde_resampled": 2.272153806686401
+      },
+      "ViT-B-16__datacomp_xl_s13b_b90k vs ViT-B-32__laion400m_e31": {
+        "diff": 7.88,
+        "se_fixed": 0.8533661780465838,
+        "se_resampled": 0.8757666349411011,
+        "ratio": 1.0262495250817105,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 2.3894252985304343,
+        "mde_resampled": 2.452146577835083
+      },
+      "ViT-B-16__datacomp_xl_s13b_b90k vs ViT-B-32__laion400m_e32": {
+        "diff": 7.98,
+        "se_fixed": 0.8573532846234709,
+        "se_resampled": 0.8854734897613525,
+        "ratio": 1.032798853917299,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 2.4005891969457185,
+        "mde_resampled": 2.479325771331787
+      },
+      "ViT-B-16__datacomp_xl_s13b_b90k vs ViT-B-32__openai": {
+        "diff": 9.78,
+        "se_fixed": 0.9406574490410611,
+        "se_resampled": 0.9774476885795593,
+        "ratio": 1.0391111977861904,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 2.6338408573149708,
+        "mde_resampled": 2.736853528022766
+      },
+      "ViT-B-16__datacomp_xl_s13b_b90k vs ViT-L-14__datacomp_xl_s13b_b90k": {
+        "diff": -5.8,
+        "se_fixed": 0.77650689820694,
+        "se_resampled": 0.794097900390625,
+        "ratio": 1.0226540192035705,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 2.1742193149794318,
+        "mde_resampled": 2.2234741210937496
+      },
+      "ViT-B-16__datacomp_xl_s13b_b90k vs ViT-L-14__openai": {
+        "diff": 3.16,
+        "se_fixed": 0.9271861054146971,
+        "se_resampled": 0.8993297219276428,
+        "ratio": 0.969955995539218,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 2.596121095161152,
+        "mde_resampled": 2.5181232213973996
+      },
+      "ViT-B-16__dfn2b vs ViT-B-16__laion2b_s34b_b88k": {
+        "diff": -0.68,
+        "se_fixed": 0.6846943890571957,
+        "se_resampled": 0.7046353816986084,
+        "ratio": 1.0291239317279508,
+        "sig_fixed": false,
+        "sig_resampled": false,
+        "mde_fixed": 1.9171442893601478,
+        "mde_resampled": 1.9729790687561033
+      },
+      "ViT-B-16__dfn2b vs ViT-B-16__laion400m_e31": {
+        "diff": 3.38,
+        "se_fixed": 0.7929718812192551,
+        "se_resampled": 0.7802553176879883,
+        "ratio": 0.9839634117773329,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 2.2203212674139143,
+        "mde_resampled": 2.184714889526367
+      },
+      "ViT-B-16__dfn2b vs ViT-B-16__laion400m_e32": {
+        "diff": 3.46,
+        "se_fixed": 0.7926264294462156,
+        "se_resampled": 0.789056122303009,
+        "ratio": 0.9954955991743789,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 2.219354002449404,
+        "mde_resampled": 2.2093571424484253
+      },
+      "ViT-B-16__dfn2b vs ViT-B-16__openai": {
+        "diff": 9.9,
+        "se_fixed": 0.9646349156652586,
+        "se_resampled": 0.9409539699554443,
+        "ratio": 0.9754508723194176,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 2.700977763862724,
+        "mde_resampled": 2.634671115875244
+      },
+      "ViT-B-16__dfn2b vs ViT-B-32__laion2b_e16": {
+        "diff": 2.72,
+        "se_fixed": 0.7581400770150437,
+        "se_resampled": 0.7613522410392761,
+        "ratio": 1.004236900437818,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 2.1227922156421224,
+        "mde_resampled": 2.131786274909973
+      },
+      "ViT-B-16__dfn2b vs ViT-B-32__laion2b_s34b_b79k": {
+        "diff": 2.36,
+        "se_fixed": 0.7588189548279657,
+        "se_resampled": 0.7827048897743225,
+        "ratio": 1.0314777784534548,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 2.1246930735183036,
+        "mde_resampled": 2.1915736913681028
+      },
+      "ViT-B-16__dfn2b vs ViT-B-32__laion400m_e31": {
+        "diff": 9.38,
+        "se_fixed": 0.826255588966452,
+        "se_resampled": 0.8409460186958313,
+        "ratio": 1.017779522372436,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 2.3135156491060656,
+        "mde_resampled": 2.3546488523483275
+      },
+      "ViT-B-16__dfn2b vs ViT-B-32__laion400m_e32": {
+        "diff": 9.48,
+        "se_fixed": 0.8180457192595036,
+        "se_resampled": 0.8331670165061951,
+        "ratio": 1.0184846603199382,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 2.29052801392661,
+        "mde_resampled": 2.332867646217346
+      },
+      "ViT-B-16__dfn2b vs ViT-B-32__openai": {
+        "diff": 11.28,
+        "se_fixed": 0.9427886563013211,
+        "se_resampled": 0.9420421719551086,
+        "ratio": 0.9992082166652906,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 2.639808237643699,
+        "mde_resampled": 2.637718081474304
+      },
+      "ViT-B-16__dfn2b vs ViT-L-14__datacomp_xl_s13b_b90k": {
+        "diff": -4.3,
+        "se_fixed": 0.8020931076585519,
+        "se_resampled": 0.8068951964378357,
+        "ratio": 1.0059869468188074,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 2.245860701443945,
+        "mde_resampled": 2.25930655002594
+      },
+      "ViT-B-16__dfn2b vs ViT-L-14__openai": {
+        "diff": 4.66,
+        "se_fixed": 0.9865382190557331,
+        "se_resampled": 0.9262903928756714,
+        "ratio": 0.9389300637153946,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 2.7623070133560526,
+        "mde_resampled": 2.5936131000518796
+      },
+      "ViT-B-16__laion2b_s34b_b88k vs ViT-B-16__laion400m_e31": {
+        "diff": 4.06,
+        "se_fixed": 0.7175174083123218,
+        "se_resampled": 0.7556304931640625,
+        "ratio": 1.0531179932503474,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 2.009048743274501,
+        "mde_resampled": 2.115765380859375
+      },
+      "ViT-B-16__laion2b_s34b_b88k vs ViT-B-16__laion400m_e32": {
+        "diff": 4.14,
+        "se_fixed": 0.7170596729523803,
+        "se_resampled": 0.7601571679115295,
+        "ratio": 1.0601030800989018,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 2.0077670842666646,
+        "mde_resampled": 2.1284400701522825
+      },
+      "ViT-B-16__laion2b_s34b_b88k vs ViT-B-16__openai": {
+        "diff": 10.58,
+        "se_fixed": 0.9102154097201893,
+        "se_resampled": 0.9177877306938171,
+        "ratio": 1.0083192625534165,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 2.54860314721653,
+        "mde_resampled": 2.569805645942688
+      },
+      "ViT-B-16__laion2b_s34b_b88k vs ViT-B-32__laion2b_e16": {
+        "diff": 3.4,
+        "se_fixed": 0.7173245810332688,
+        "se_resampled": 0.723689615726471,
+        "ratio": 1.0088732978926132,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 2.0085088268931526,
+        "mde_resampled": 2.0263309240341187
+      },
+      "ViT-B-16__laion2b_s34b_b88k vs ViT-B-32__laion2b_s34b_b79k": {
+        "diff": 3.04,
+        "se_fixed": 0.715590993843879,
+        "se_resampled": 0.7398721575737,
+        "ratio": 1.033931622866565,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 2.0036547827628612,
+        "mde_resampled": 2.07164204120636
+      },
+      "ViT-B-16__laion2b_s34b_b88k vs ViT-B-32__laion400m_e31": {
+        "diff": 10.06,
+        "se_fixed": 0.8226014059513107,
+        "se_resampled": 0.8521580100059509,
+        "ratio": 1.0359306510307493,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 2.3032839366636697,
+        "mde_resampled": 2.3860424280166623
+      },
+      "ViT-B-16__laion2b_s34b_b88k vs ViT-B-32__laion400m_e32": {
+        "diff": 10.16,
+        "se_fixed": 0.8230746332209806,
+        "se_resampled": 0.8468586206436157,
+        "ratio": 1.0288965137092854,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 2.3046089730187456,
+        "mde_resampled": 2.371204137802124
+      },
+      "ViT-B-16__laion2b_s34b_b88k vs ViT-B-32__openai": {
+        "diff": 11.96,
+        "se_fixed": 0.8686270275054265,
+        "se_resampled": 0.9107422232627869,
+        "ratio": 1.0484847862474522,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 2.432155677015194,
+        "mde_resampled": 2.550078225135803
+      },
+      "ViT-B-16__laion2b_s34b_b88k vs ViT-L-14__datacomp_xl_s13b_b90k": {
+        "diff": -3.62,
+        "se_fixed": 0.7126032580639828,
+        "se_resampled": 0.7458444833755493,
+        "ratio": 1.04664759097773,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 1.9952891225791518,
+        "mde_resampled": 2.088364553451538
+      },
+      "ViT-B-16__laion2b_s34b_b88k vs ViT-L-14__openai": {
+        "diff": 5.34,
+        "se_fixed": 0.9212671345126413,
+        "se_resampled": 0.8866578340530396,
+        "ratio": 0.9624329370243839,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 2.5795479766353955,
+        "mde_resampled": 2.4826419353485107
+      },
+      "ViT-B-16__laion400m_e31 vs ViT-B-16__laion400m_e32": {
+        "diff": 0.08,
+        "se_fixed": 0.16977167732699827,
+        "se_resampled": 0.20269152522087097,
+        "ratio": 1.1939065950939836,
+        "sig_fixed": false,
+        "sig_resampled": false,
+        "mde_fixed": 0.47536069651559515,
+        "mde_resampled": 0.5675362706184387
+      },
+      "ViT-B-16__laion400m_e31 vs ViT-B-16__openai": {
+        "diff": 6.52,
+        "se_fixed": 0.9695512516776149,
+        "se_resampled": 0.9390944838523865,
+        "ratio": 0.9685867376556638,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 2.7147435046973216,
+        "mde_resampled": 2.629464554786682
+      },
+      "ViT-B-16__laion400m_e31 vs ViT-B-32__laion2b_e16": {
+        "diff": -0.66,
+        "se_fixed": 0.7449290699921163,
+        "se_resampled": 0.7559818029403687,
+        "ratio": 1.0148372957822271,
+        "sig_fixed": false,
+        "sig_resampled": false,
+        "mde_fixed": 2.0858013959779256,
+        "mde_resampled": 2.1167490482330322
+      },
+      "ViT-B-16__laion400m_e31 vs ViT-B-32__laion2b_s34b_b79k": {
+        "diff": -1.02,
+        "se_fixed": 0.7407484784380649,
+        "se_resampled": 0.7804167866706848,
+        "ratio": 1.053551656719247,
+        "sig_fixed": false,
+        "sig_resampled": false,
+        "mde_fixed": 2.0740957396265816,
+        "mde_resampled": 2.1851670026779173
+      },
+      "ViT-B-16__laion400m_e31 vs ViT-B-32__laion400m_e31": {
+        "diff": 6.0,
+        "se_fixed": 0.8394669169804755,
+        "se_resampled": 0.8593214750289917,
+        "ratio": 1.0236513883357454,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 2.3505073675453314,
+        "mde_resampled": 2.4061001300811764
+      },
+      "ViT-B-16__laion400m_e31 vs ViT-B-32__laion400m_e32": {
+        "diff": 6.1,
+        "se_fixed": 0.835157163345611,
+        "se_resampled": 0.8529598712921143,
+        "ratio": 1.0213165961184913,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 2.3384400573677104,
+        "mde_resampled": 2.3882876396179196
+      },
+      "ViT-B-16__laion400m_e31 vs ViT-B-32__openai": {
+        "diff": 7.9,
+        "se_fixed": 0.9004447794289224,
+        "se_resampled": 0.9458837509155273,
+        "ratio": 1.0504628074088265,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 2.521245382400983,
+        "mde_resampled": 2.6484745025634764
+      },
+      "ViT-B-16__laion400m_e31 vs ViT-L-14__datacomp_xl_s13b_b90k": {
+        "diff": -7.68,
+        "se_fixed": 0.8119586669756514,
+        "se_resampled": 0.857307493686676,
+        "ratio": 1.0558511517340383,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 2.273484267531824,
+        "mde_resampled": 2.400460982322693
+      },
+      "ViT-B-16__laion400m_e31 vs ViT-L-14__openai": {
+        "diff": 1.28,
+        "se_fixed": 0.9847493748824272,
+        "se_resampled": 0.9659118056297302,
+        "ratio": 0.9808706969172273,
+        "sig_fixed": false,
+        "sig_resampled": false,
+        "mde_fixed": 2.757298249670796,
+        "mde_resampled": 2.7045530557632445
+      },
+      "ViT-B-16__laion400m_e32 vs ViT-B-16__openai": {
+        "diff": 6.44,
+        "se_fixed": 0.9811672075080216,
+        "se_resampled": 0.9474828839302063,
+        "ratio": 0.965669130276615,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 2.74726818102246,
+        "mde_resampled": 2.6529520750045776
+      },
+      "ViT-B-16__laion400m_e32 vs ViT-B-32__laion2b_e16": {
+        "diff": -0.74,
+        "se_fixed": 0.7470009440492097,
+        "se_resampled": 0.7767096161842346,
+        "ratio": 1.0397705951668352,
+        "sig_fixed": false,
+        "sig_resampled": false,
+        "mde_fixed": 2.091602643337787,
+        "mde_resampled": 2.174786925315857
+      },
+      "ViT-B-16__laion400m_e32 vs ViT-B-32__laion2b_s34b_b79k": {
+        "diff": -1.1,
+        "se_fixed": 0.7438705151727304,
+        "se_resampled": 0.7914056181907654,
+        "ratio": 1.063902388989026,
+        "sig_fixed": false,
+        "sig_resampled": false,
+        "mde_fixed": 2.082837442483645,
+        "mde_resampled": 2.215935730934143
+      },
+      "ViT-B-16__laion400m_e32 vs ViT-B-32__laion400m_e31": {
+        "diff": 5.92,
+        "se_fixed": 0.83189280898782,
+        "se_resampled": 0.860362708568573,
+        "ratio": 1.0342230384409656,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 2.329299865165896,
+        "mde_resampled": 2.409015583992004
+      },
+      "ViT-B-16__laion400m_e32 vs ViT-B-32__laion400m_e32": {
+        "diff": 6.02,
+        "se_fixed": 0.8285203956729406,
+        "se_resampled": 0.8550891280174255,
+        "ratio": 1.0320676865448863,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 2.3198571078842334,
+        "mde_resampled": 2.3942495584487915
+      },
+      "ViT-B-16__laion400m_e32 vs ViT-B-32__openai": {
+        "diff": 7.82,
+        "se_fixed": 0.9064597449800347,
+        "se_resampled": 0.9620624780654907,
+        "ratio": 1.0613405431331986,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 2.538087285944097,
+        "mde_resampled": 2.693774938583374
+      },
+      "ViT-B-16__laion400m_e32 vs ViT-L-14__datacomp_xl_s13b_b90k": {
+        "diff": -7.76,
+        "se_fixed": 0.8190563187310463,
+        "se_resampled": 0.8623909950256348,
+        "ratio": 1.0529080544323572,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 2.2933576924469294,
+        "mde_resampled": 2.4146947860717773
+      },
+      "ViT-B-16__laion400m_e32 vs ViT-L-14__openai": {
+        "diff": 1.2,
+        "se_fixed": 0.9997797555259657,
+        "se_resampled": 0.9784018993377686,
+        "ratio": 0.9786174344198932,
+        "sig_fixed": false,
+        "sig_resampled": false,
+        "mde_fixed": 2.7993833154727037,
+        "mde_resampled": 2.739525318145752
+      },
+      "ViT-B-16__openai vs ViT-B-32__laion2b_e16": {
+        "diff": -7.18,
+        "se_fixed": 0.9716953183955307,
+        "se_resampled": 0.9538759589195251,
+        "ratio": 0.9816615773085858,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 2.7207468915074857,
+        "mde_resampled": 2.6708526849746703
+      },
+      "ViT-B-16__openai vs ViT-B-32__laion2b_s34b_b79k": {
+        "diff": -7.54,
+        "se_fixed": 0.973496839284081,
+        "se_resampled": 0.9497388005256653,
+        "ratio": 0.9755951557316944,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 2.725791149995427,
+        "mde_resampled": 2.6592686414718627
+      },
+      "ViT-B-16__openai vs ViT-B-32__laion400m_e31": {
+        "diff": -0.52,
+        "se_fixed": 1.0134874230876063,
+        "se_resampled": 1.006034255027771,
+        "ratio": 0.9926460182040255,
+        "sig_fixed": false,
+        "sig_resampled": false,
+        "mde_fixed": 2.8377647846452976,
+        "mde_resampled": 2.8168959140777585
+      },
+      "ViT-B-16__openai vs ViT-B-32__laion400m_e32": {
+        "diff": -0.42,
+        "se_fixed": 1.0113587130422352,
+        "se_resampled": 0.9958236217498779,
+        "ratio": 0.9846393855196771,
+        "sig_fixed": false,
+        "sig_resampled": false,
+        "mde_fixed": 2.8318043965182587,
+        "mde_resampled": 2.788306140899658
+      },
+      "ViT-B-16__openai vs ViT-B-32__openai": {
+        "diff": 1.38,
+        "se_fixed": 0.8786738118708601,
+        "se_resampled": 0.9256954193115234,
+        "ratio": 1.0535142925684169,
+        "sig_fixed": false,
+        "sig_resampled": false,
+        "mde_fixed": 2.460286673238408,
+        "mde_resampled": 2.5919471740722653
+      },
+      "ViT-B-16__openai vs ViT-L-14__datacomp_xl_s13b_b90k": {
+        "diff": -14.2,
+        "se_fixed": 0.9491369031182283,
+        "se_resampled": 0.9463449716567993,
+        "ratio": 0.9970584523136161,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 2.657583328731039,
+        "mde_resampled": 2.649765920639038
+      },
+      "ViT-B-16__openai vs ViT-L-14__openai": {
+        "diff": -5.24,
+        "se_fixed": 0.9098187567698142,
+        "se_resampled": 0.9064770936965942,
+        "ratio": 0.9963271112533622,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 2.5474925189554796,
+        "mde_resampled": 2.5381358623504635
+      },
+      "ViT-B-32__laion2b_e16 vs ViT-B-32__laion2b_s34b_b79k": {
+        "diff": -0.36,
+        "se_fixed": 0.6907586753328167,
+        "se_resampled": 0.7147266864776611,
+        "ratio": 1.0346980964564743,
+        "sig_fixed": false,
+        "sig_resampled": false,
+        "mde_fixed": 1.9341242909318865,
+        "mde_resampled": 2.001234722137451
+      },
+      "ViT-B-32__laion2b_e16 vs ViT-B-32__laion400m_e31": {
+        "diff": 6.66,
+        "se_fixed": 0.783746552565725,
+        "se_resampled": 0.7864588499069214,
+        "ratio": 1.00346068168634,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 2.19449034718403,
+        "mde_resampled": 2.20208477973938
+      },
+      "ViT-B-32__laion2b_e16 vs ViT-B-32__laion400m_e32": {
+        "diff": 6.76,
+        "se_fixed": 0.784166638742887,
+        "se_resampled": 0.7892793416976929,
+        "ratio": 1.0065199189843146,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 2.1956665884800834,
+        "mde_resampled": 2.20998215675354
+      },
+      "ViT-B-32__laion2b_e16 vs ViT-B-32__openai": {
+        "diff": 8.56,
+        "se_fixed": 0.8575907309794467,
+        "se_resampled": 0.8895001411437988,
+        "ratio": 1.0372082031809144,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 2.4012540467424506,
+        "mde_resampled": 2.4906003952026365
+      },
+      "ViT-B-32__laion2b_e16 vs ViT-L-14__datacomp_xl_s13b_b90k": {
+        "diff": -7.02,
+        "se_fixed": 0.82643971504436,
+        "se_resampled": 0.8429140448570251,
+        "ratio": 1.019934097445669,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 2.314031202124208,
+        "mde_resampled": 2.3601593255996702
+      },
+      "ViT-B-32__laion2b_e16 vs ViT-L-14__openai": {
+        "diff": 1.94,
+        "se_fixed": 0.9724103979195111,
+        "se_resampled": 0.9169704914093018,
+        "ratio": 0.9429871311240356,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 2.722749114174631,
+        "mde_resampled": 2.5675173759460446
+      },
+      "ViT-B-32__laion2b_s34b_b79k vs ViT-B-32__laion400m_e31": {
+        "diff": 7.02,
+        "se_fixed": 0.7713070170266277,
+        "se_resampled": 0.826959490776062,
+        "ratio": 1.0721534648601712,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 2.1596596476745575,
+        "mde_resampled": 2.3154865741729735
+      },
+      "ViT-B-32__laion2b_s34b_b79k vs ViT-B-32__laion400m_e32": {
+        "diff": 7.12,
+        "se_fixed": 0.7670031902762163,
+        "se_resampled": 0.8253575563430786,
+        "ratio": 1.0760809952379045,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 2.1476089327734056,
+        "mde_resampled": 2.3110011577606198
+      },
+      "ViT-B-32__laion2b_s34b_b79k vs ViT-B-32__openai": {
+        "diff": 8.92,
+        "se_fixed": 0.8660159257101359,
+        "se_resampled": 0.927173912525177,
+        "ratio": 1.0706199331899022,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 2.4248445919883803,
+        "mde_resampled": 2.5960869550704953
+      },
+      "ViT-B-32__laion2b_s34b_b79k vs ViT-L-14__datacomp_xl_s13b_b90k": {
+        "diff": -6.66,
+        "se_fixed": 0.7979229794166108,
+        "se_resampled": 0.8343670964241028,
+        "ratio": 1.0456737278504469,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 2.23418434236651,
+        "mde_resampled": 2.3362278699874874
+      },
+      "ViT-B-32__laion2b_s34b_b79k vs ViT-L-14__openai": {
+        "diff": 2.3,
+        "se_fixed": 0.9960432230089727,
+        "se_resampled": 0.951001763343811,
+        "ratio": 0.9547796133494139,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 2.7889210244251235,
+        "mde_resampled": 2.6628049373626705
+      },
+      "ViT-B-32__laion400m_e31 vs ViT-B-32__laion400m_e32": {
+        "diff": 0.1,
+        "se_fixed": 0.17555859654491668,
+        "se_resampled": 0.20977479219436646,
+        "ratio": 1.194899004223331,
+        "sig_fixed": false,
+        "sig_resampled": false,
+        "mde_fixed": 0.49156407032576666,
+        "mde_resampled": 0.587369418144226
+      },
+      "ViT-B-32__laion400m_e31 vs ViT-B-32__openai": {
+        "diff": 1.9,
+        "se_fixed": 0.9064279406613698,
+        "se_resampled": 0.9603731036186218,
+        "ratio": 1.0595140115803263,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 2.537998233851835,
+        "mde_resampled": 2.6890446901321408
+      },
+      "ViT-B-32__laion400m_e31 vs ViT-L-14__datacomp_xl_s13b_b90k": {
+        "diff": -13.68,
+        "se_fixed": 0.942414848007896,
+        "se_resampled": 0.9822346568107605,
+        "ratio": 1.042252951433264,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 2.6387615744221087,
+        "mde_resampled": 2.7502570390701293
+      },
+      "ViT-B-32__laion400m_e31 vs ViT-L-14__openai": {
+        "diff": -4.72,
+        "se_fixed": 1.061531181100418,
+        "se_resampled": 1.0184109210968018,
+        "ratio": 0.9593791866208617,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 2.9722873070811704,
+        "mde_resampled": 2.851550579071045
+      },
+      "ViT-B-32__laion400m_e32 vs ViT-B-32__openai": {
+        "diff": 1.8,
+        "se_fixed": 0.8997608402067572,
+        "se_resampled": 0.9593964219093323,
+        "ratio": 1.0662793700700193,
+        "sig_fixed": true,
+        "sig_resampled": false,
+        "mde_fixed": 2.51933035257892,
+        "mde_resampled": 2.68630998134613
+      },
+      "ViT-B-32__laion400m_e32 vs ViT-L-14__datacomp_xl_s13b_b90k": {
+        "diff": -13.78,
+        "se_fixed": 0.9407425772210996,
+        "se_resampled": 0.9869187474250793,
+        "ratio": 1.0490848095133332,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 2.6340792162190785,
+        "mde_resampled": 2.763372492790222
+      },
+      "ViT-B-32__laion400m_e32 vs ViT-L-14__openai": {
+        "diff": -4.82,
+        "se_fixed": 1.0627780093213715,
+        "se_resampled": 1.016309142112732,
+        "ratio": 0.9562760361984608,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 2.97577842609984,
+        "mde_resampled": 2.8456655979156493
+      },
+      "ViT-B-32__openai vs ViT-L-14__datacomp_xl_s13b_b90k": {
+        "diff": -15.58,
+        "se_fixed": 0.9512983593849873,
+        "se_resampled": 0.9964834451675415,
+        "ratio": 1.0474983325018727,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 2.6636354062779644,
+        "mde_resampled": 2.790153646469116
+      },
+      "ViT-B-32__openai vs ViT-L-14__openai": {
+        "diff": -6.62,
+        "se_fixed": 0.9915436242338299,
+        "se_resampled": 0.9893512725830078,
+        "ratio": 0.9977889508870412,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 2.7763221478547235,
+        "mde_resampled": 2.770183563232422
+      },
+      "ViT-L-14__datacomp_xl_s13b_b90k vs ViT-L-14__openai": {
+        "diff": 8.96,
+        "se_fixed": 0.8861736306749958,
+        "se_resampled": 0.8371610045433044,
+        "ratio": 0.9446918476976588,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 2.481286165889988,
+        "mde_resampled": 2.3440508127212523
+      }
+    },
+    "summary": {
+      "ratio_median": 1.0070448401010594,
+      "ratio_range": [
+        0.9245962448097813,
+        1.194899004223331
+      ],
+      "mde_fixed_median": 2.310227350785931,
+      "mde_resampled_median": 2.365681731700897,
+      "verdict_changes": 1
+    }
+  },
+  "coco": {
+    "images": 5000,
+    "captions": 25010,
+    "models": 16,
+    "pairs": {
+      "ViT-B-16-SigLIP2__webli vs ViT-B-16-SigLIP__webli": {
+        "diff": 5.381847261095562,
+        "se_fixed": 0.3105102003958054,
+        "se_resampled": 0.32554829120635986,
+        "ratio": 1.0484302634547449,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 0.8694285611082551,
+        "mde_resampled": 0.9115352153778076
+      },
+      "ViT-B-16-SigLIP2__webli vs ViT-B-16-quickgelu__metaclip_fullcc": {
+        "diff": 11.811275489804078,
+        "se_fixed": 0.3764538536997365,
+        "se_resampled": 0.39295339584350586,
+        "ratio": 1.043828857060737,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 1.054070790359262,
+        "mde_resampled": 1.1002695083618164
+      },
+      "ViT-B-16-SigLIP2__webli vs ViT-B-16__datacomp_xl_s13b_b90k": {
+        "diff": 13.030787684926029,
+        "se_fixed": 0.38126898553380284,
+        "se_resampled": 0.4040059447288513,
+        "ratio": 1.0596349560487202,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 1.067553159494648,
+        "mde_resampled": 1.1312166452407837
+      },
+      "ViT-B-16-SigLIP2__webli vs ViT-B-16__dfn2b": {
+        "diff": 9.812075169932028,
+        "se_fixed": 0.3681564788025278,
+        "se_resampled": 0.3876758813858032,
+        "ratio": 1.0530193102855736,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 1.0308381406470777,
+        "mde_resampled": 1.085492467880249
+      },
+      "ViT-B-16-SigLIP2__webli vs ViT-B-16__laion2b_s34b_b88k": {
+        "diff": 10.843662534986006,
+        "se_fixed": 0.37699915899228315,
+        "se_resampled": 0.39972373843193054,
+        "ratio": 1.0602775335106585,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 1.0555976451783928,
+        "mde_resampled": 1.1192264676094055
+      },
+      "ViT-B-16-SigLIP2__webli vs ViT-B-16__laion400m_e31": {
+        "diff": 14.85405837664934,
+        "se_fixed": 0.38719497383120716,
+        "se_resampled": 0.4107424318790436,
+        "ratio": 1.0608155054670252,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 1.0841459267273799,
+        "mde_resampled": 1.1500788092613219
+      },
+      "ViT-B-16-SigLIP2__webli vs ViT-B-16__laion400m_e32": {
+        "diff": 14.866053578568573,
+        "se_fixed": 0.38758377742565664,
+        "se_resampled": 0.4053148031234741,
+        "ratio": 1.045747595050514,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 1.0852345767918385,
+        "mde_resampled": 1.1348814487457275
+      },
+      "ViT-B-16-SigLIP2__webli vs ViT-B-16__openai": {
+        "diff": 22.77888844462215,
+        "se_fixed": 0.45691402142732823,
+        "se_resampled": 0.47741571068763733,
+        "ratio": 1.044869906150538,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 1.279359259996519,
+        "mde_resampled": 1.3367639899253845
+      },
+      "ViT-B-16-SigLIP2__webli vs ViT-B-32__laion2b_e16": {
+        "diff": 14.062375049980009,
+        "se_fixed": 0.39310289006465643,
+        "se_resampled": 0.4088484048843384,
+        "ratio": 1.0400544366821933,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 1.100688092181038,
+        "mde_resampled": 1.1447755336761474
+      },
+      "ViT-B-16-SigLIP2__webli vs ViT-B-32__laion2b_s34b_b79k": {
+        "diff": 13.83046781287485,
+        "se_fixed": 0.39393891778524803,
+        "se_resampled": 0.4096761643886566,
+        "ratio": 1.0399484435096804,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 1.1030289697986944,
+        "mde_resampled": 1.1470932602882384
+      },
+      "ViT-B-16-SigLIP2__webli vs ViT-B-32__laion400m_e31": {
+        "diff": 18.96841263494602,
+        "se_fixed": 0.4228567719972694,
+        "se_resampled": 0.4518521726131439,
+        "ratio": 1.0685702642975805,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 1.1839989615923543,
+        "mde_resampled": 1.265186083316803
+      },
+      "ViT-B-16-SigLIP2__webli vs ViT-B-32__laion400m_e32": {
+        "diff": 18.876449420231907,
+        "se_fixed": 0.42406057505889516,
+        "se_resampled": 0.4543229937553406,
+        "ratio": 1.0713634336138003,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 1.1873696101649063,
+        "mde_resampled": 1.2721043825149536
+      },
+      "ViT-B-16-SigLIP2__webli vs ViT-B-32__openai": {
+        "diff": 22.930827668932427,
+        "se_fixed": 0.45443359324943444,
+        "se_resampled": 0.45699021220207214,
+        "ratio": 1.0056259462121993,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 1.2724140610984163,
+        "mde_resampled": 1.2795725941658018
+      },
+      "ViT-B-16-SigLIP2__webli vs ViT-L-14__datacomp_xl_s13b_b90k": {
+        "diff": 7.449020391843263,
+        "se_fixed": 0.36517763032389616,
+        "se_resampled": 0.39145755767822266,
+        "ratio": 1.0719647787051396,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 1.0224973649069091,
+        "mde_resampled": 1.0960811614990233
+      },
+      "ViT-B-16-SigLIP2__webli vs ViT-L-14__openai": {
+        "diff": 16.865253898440624,
+        "se_fixed": 0.4365616510854383,
+        "se_resampled": 0.4477503001689911,
+        "ratio": 1.0256290241154578,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 1.2223726230392271,
+        "mde_resampled": 1.2537008404731749
+      },
+      "ViT-B-16-SigLIP__webli vs ViT-B-16-quickgelu__metaclip_fullcc": {
+        "diff": 6.429428228708517,
+        "se_fixed": 0.3783213549873473,
+        "se_resampled": 0.3863779902458191,
+        "ratio": 1.021295745408665,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 1.0592997939645723,
+        "mde_resampled": 1.0818583726882933
+      },
+      "ViT-B-16-SigLIP__webli vs ViT-B-16__datacomp_xl_s13b_b90k": {
+        "diff": 7.648940423830468,
+        "se_fixed": 0.38552914365420327,
+        "se_resampled": 0.40635886788368225,
+        "ratio": 1.0540289225142523,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 1.079481602231769,
+        "mde_resampled": 1.1378048300743102
+      },
+      "ViT-B-16-SigLIP__webli vs ViT-B-16__dfn2b": {
+        "diff": 4.430227908836465,
+        "se_fixed": 0.3738800732958574,
+        "se_resampled": 0.39558467268943787,
+        "ratio": 1.0580523032486016,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 1.0468642052284005,
+        "mde_resampled": 1.107637083530426
+      },
+      "ViT-B-16-SigLIP__webli vs ViT-B-16__laion2b_s34b_b88k": {
+        "diff": 5.461815273890444,
+        "se_fixed": 0.3774681549043566,
+        "se_resampled": 0.39793869853019714,
+        "ratio": 1.0542311804581963,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 1.0569108337321984,
+        "mde_resampled": 1.1142283558845518
+      },
+      "ViT-B-16-SigLIP__webli vs ViT-B-16__laion400m_e31": {
+        "diff": 9.472211115553778,
+        "se_fixed": 0.38371509176307944,
+        "se_resampled": 0.40143531560897827,
+        "ratio": 1.0461806799531357,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 1.0744022569366223,
+        "mde_resampled": 1.124018883705139
+      },
+      "ViT-B-16-SigLIP__webli vs ViT-B-16__laion400m_e32": {
+        "diff": 9.48420631747301,
+        "se_fixed": 0.38509500378489026,
+        "se_resampled": 0.3974652886390686,
+        "ratio": 1.0321226833186552,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 1.0782660105976927,
+        "mde_resampled": 1.112902808189392
+      },
+      "ViT-B-16-SigLIP__webli vs ViT-B-16__openai": {
+        "diff": 17.39704118352659,
+        "se_fixed": 0.4510290175017355,
+        "se_resampled": 0.47002220153808594,
+        "ratio": 1.042110780680042,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 1.2628812490048593,
+        "mde_resampled": 1.3160621643066406
+      },
+      "ViT-B-16-SigLIP__webli vs ViT-B-32__laion2b_e16": {
+        "diff": 8.680527788884445,
+        "se_fixed": 0.3951501768930994,
+        "se_resampled": 0.4081740379333496,
+        "ratio": 1.0329592691635656,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 1.1064204953006782,
+        "mde_resampled": 1.1428873062133789
+      },
+      "ViT-B-16-SigLIP__webli vs ViT-B-32__laion2b_s34b_b79k": {
+        "diff": 8.448620551779289,
+        "se_fixed": 0.39615707819488283,
+        "se_resampled": 0.4092593193054199,
+        "ratio": 1.0330733485067043,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 1.1092398189456718,
+        "mde_resampled": 1.1459260940551756
+      },
+      "ViT-B-16-SigLIP__webli vs ViT-B-32__laion400m_e31": {
+        "diff": 13.58656537385046,
+        "se_fixed": 0.4208376776366085,
+        "se_resampled": 0.43489429354667664,
+        "ratio": 1.0334015147812072,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 1.1783454973825038,
+        "mde_resampled": 1.2177040219306945
+      },
+      "ViT-B-16-SigLIP__webli vs ViT-B-32__laion400m_e32": {
+        "diff": 13.494602159136345,
+        "se_fixed": 0.42204415833958214,
+        "se_resampled": 0.440091609954834,
+        "ratio": 1.0427619983801093,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 1.18172364335083,
+        "mde_resampled": 1.232256507873535
+      },
+      "ViT-B-16-SigLIP__webli vs ViT-B-32__openai": {
+        "diff": 17.548980407836865,
+        "se_fixed": 0.45413449617727053,
+        "se_resampled": 0.46307820081710815,
+        "ratio": 1.019693955678598,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 1.2715765892963573,
+        "mde_resampled": 1.2966189622879027
+      },
+      "ViT-B-16-SigLIP__webli vs ViT-L-14__datacomp_xl_s13b_b90k": {
+        "diff": 2.067173130747701,
+        "se_fixed": 0.3774837524973391,
+        "se_resampled": 0.39823782444000244,
+        "ratio": 1.05498004034706,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 1.0569545069925494,
+        "mde_resampled": 1.1150659084320067
+      },
+      "ViT-B-16-SigLIP__webli vs ViT-L-14__openai": {
+        "diff": 11.483406637345063,
+        "se_fixed": 0.43855206342293923,
+        "se_resampled": 0.4466678500175476,
+        "ratio": 1.0185058679949284,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 1.2279457775842297,
+        "mde_resampled": 1.2506699800491332
+      },
+      "ViT-B-16-quickgelu__metaclip_fullcc vs ViT-B-16__datacomp_xl_s13b_b90k": {
+        "diff": 1.2195121951219512,
+        "se_fixed": 0.34806592382134177,
+        "se_resampled": 0.3533187210559845,
+        "ratio": 1.0150913860712747,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 0.9745845866997569,
+        "mde_resampled": 0.9892924189567566
+      },
+      "ViT-B-16-quickgelu__metaclip_fullcc vs ViT-B-16__dfn2b": {
+        "diff": -1.9992003198720512,
+        "se_fixed": 0.3513997883021367,
+        "se_resampled": 0.37103796005249023,
+        "ratio": 1.055885553731377,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 0.9839194072459827,
+        "mde_resampled": 1.0389062881469726
+      },
+      "ViT-B-16-quickgelu__metaclip_fullcc vs ViT-B-16__laion2b_s34b_b88k": {
+        "diff": -0.9676129548180727,
+        "se_fixed": 0.34820199875449603,
+        "se_resampled": 0.36588457226753235,
+        "ratio": 1.0507825158278417,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 0.9749655965125889,
+        "mde_resampled": 1.0244768023490904
+      },
+      "ViT-B-16-quickgelu__metaclip_fullcc vs ViT-B-16__laion400m_e31": {
+        "diff": 3.042782886845262,
+        "se_fixed": 0.35674530628771634,
+        "se_resampled": 0.3608766496181488,
+        "ratio": 1.0115806522401742,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 0.9988868576056057,
+        "mde_resampled": 1.0104546189308166
+      },
+      "ViT-B-16-quickgelu__metaclip_fullcc vs ViT-B-16__laion400m_e32": {
+        "diff": 3.054778088764494,
+        "se_fixed": 0.3564346746620625,
+        "se_resampled": 0.35382089018821716,
+        "ratio": 0.9926668625146431,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 0.998017089053775,
+        "mde_resampled": 0.990698492527008
+      },
+      "ViT-B-16-quickgelu__metaclip_fullcc vs ViT-B-16__openai": {
+        "diff": 10.967612954818073,
+        "se_fixed": 0.433283325295881,
+        "se_resampled": 0.45992934703826904,
+        "ratio": 1.06149791645961,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 1.2131933108284667,
+        "mde_resampled": 1.2878021717071533
+      },
+      "ViT-B-16-quickgelu__metaclip_fullcc vs ViT-B-32__laion2b_e16": {
+        "diff": 2.2510995601759296,
+        "se_fixed": 0.3648289537460916,
+        "se_resampled": 0.3884041905403137,
+        "ratio": 1.064619972050326,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 1.0215210704890565,
+        "mde_resampled": 1.0875317335128782
+      },
+      "ViT-B-16-quickgelu__metaclip_fullcc vs ViT-B-32__laion2b_s34b_b79k": {
+        "diff": 2.019192323070772,
+        "se_fixed": 0.3629043327658861,
+        "se_resampled": 0.3776821494102478,
+        "ratio": 1.0407209705426557,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 1.016132131744481,
+        "mde_resampled": 1.0575100183486938
+      },
+      "ViT-B-16-quickgelu__metaclip_fullcc vs ViT-B-32__laion400m_e31": {
+        "diff": 7.157137145141943,
+        "se_fixed": 0.389667537022022,
+        "se_resampled": 0.4163844585418701,
+        "ratio": 1.0685633751377606,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 1.0910691036616615,
+        "mde_resampled": 1.1658764839172362
+      },
+      "ViT-B-16-quickgelu__metaclip_fullcc vs ViT-B-32__laion400m_e32": {
+        "diff": 7.065173930427829,
+        "se_fixed": 0.38981247090391924,
+        "se_resampled": 0.4191916286945343,
+        "ratio": 1.0753674137784484,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 1.0914749185309738,
+        "mde_resampled": 1.1737365603446959
+      },
+      "ViT-B-16-quickgelu__metaclip_fullcc vs ViT-B-32__openai": {
+        "diff": 11.119552179128348,
+        "se_fixed": 0.4331851616118204,
+        "se_resampled": 0.43899911642074585,
+        "ratio": 1.0134214080355213,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 1.2129184525130972,
+        "mde_resampled": 1.2291975259780883
+      },
+      "ViT-B-16-quickgelu__metaclip_fullcc vs ViT-L-14__datacomp_xl_s13b_b90k": {
+        "diff": -4.362255097960816,
+        "se_fixed": 0.3713848069605974,
+        "se_resampled": 0.37503764033317566,
+        "ratio": 1.0098357103040185,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 1.0398774594896727,
+        "mde_resampled": 1.0501053929328918
+      },
+      "ViT-B-16-quickgelu__metaclip_fullcc vs ViT-L-14__openai": {
+        "diff": 5.053978408636546,
+        "se_fixed": 0.43801446686027384,
+        "se_resampled": 0.45173534750938416,
+        "ratio": 1.0313251768770626,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 1.2264405072087667,
+        "mde_resampled": 1.2648589730262756
+      },
+      "ViT-B-16__datacomp_xl_s13b_b90k vs ViT-B-16__dfn2b": {
+        "diff": -3.2187125149940026,
+        "se_fixed": 0.33603801172268655,
+        "se_resampled": 0.36365342140197754,
+        "ratio": 1.0821794223151173,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 0.9409064328235223,
+        "mde_resampled": 1.018229579925537
+      },
+      "ViT-B-16__datacomp_xl_s13b_b90k vs ViT-B-16__laion2b_s34b_b88k": {
+        "diff": -2.187125149940024,
+        "se_fixed": 0.331666673311529,
+        "se_resampled": 0.3562653064727783,
+        "ratio": 1.0741667316635828,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 0.9286666852722811,
+        "mde_resampled": 0.9975428581237792
+      },
+      "ViT-B-16__datacomp_xl_s13b_b90k vs ViT-B-16__laion400m_e31": {
+        "diff": 1.8232706917233106,
+        "se_fixed": 0.3439960278575306,
+        "se_resampled": 0.3606976568698883,
+        "ratio": 1.0485518077530676,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 0.9631888780010855,
+        "mde_resampled": 1.0099534392356873
+      },
+      "ViT-B-16__datacomp_xl_s13b_b90k vs ViT-B-16__laion400m_e32": {
+        "diff": 1.835265893642543,
+        "se_fixed": 0.344239680846459,
+        "se_resampled": 0.3558785319328308,
+        "ratio": 1.0338103122154678,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 0.9638711063700851,
+        "mde_resampled": 0.9964598894119262
+      },
+      "ViT-B-16__datacomp_xl_s13b_b90k vs ViT-B-16__openai": {
+        "diff": 9.748100759696122,
+        "se_fixed": 0.4171718356867198,
+        "se_resampled": 0.44600561261177063,
+        "ratio": 1.0691172664558877,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 1.1680811399228153,
+        "mde_resampled": 1.2488157153129578
+      },
+      "ViT-B-16__datacomp_xl_s13b_b90k vs ViT-B-32__laion2b_e16": {
+        "diff": 1.0315873650539784,
+        "se_fixed": 0.3541759041902007,
+        "se_resampled": 0.37415677309036255,
+        "ratio": 1.0564150995699348,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 0.9916925317325618,
+        "mde_resampled": 1.047638964653015
+      },
+      "ViT-B-16__datacomp_xl_s13b_b90k vs ViT-B-32__laion2b_s34b_b79k": {
+        "diff": 0.7996801279488205,
+        "se_fixed": 0.35564728884764973,
+        "se_resampled": 0.3658345341682434,
+        "ratio": 1.0286442372542803,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 0.9958124087734191,
+        "mde_resampled": 1.0243366956710815
+      },
+      "ViT-B-16__datacomp_xl_s13b_b90k vs ViT-B-32__laion400m_e31": {
+        "diff": 5.937624950019992,
+        "se_fixed": 0.37376150790719126,
+        "se_resampled": 0.39289337396621704,
+        "ratio": 1.0511873632096338,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 1.0465322221401354,
+        "mde_resampled": 1.1001014471054076
+      },
+      "ViT-B-16__datacomp_xl_s13b_b90k vs ViT-B-32__laion400m_e32": {
+        "diff": 5.845661735305877,
+        "se_fixed": 0.3756458221638411,
+        "se_resampled": 0.39371028542518616,
+        "ratio": 1.0480890833745677,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 1.051808302058755,
+        "mde_resampled": 1.1023887991905212
+      },
+      "ViT-B-16__datacomp_xl_s13b_b90k vs ViT-B-32__openai": {
+        "diff": 9.900039984006398,
+        "se_fixed": 0.4161552235252687,
+        "se_resampled": 0.41994205117225647,
+        "ratio": 1.0090995557256484,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 1.1652346258707522,
+        "mde_resampled": 1.175837743282318
+      },
+      "ViT-B-16__datacomp_xl_s13b_b90k vs ViT-L-14__datacomp_xl_s13b_b90k": {
+        "diff": -5.581767293082767,
+        "se_fixed": 0.344295053157607,
+        "se_resampled": 0.35377803444862366,
+        "ratio": 1.0275431819424825,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 0.9640261488412996,
+        "mde_resampled": 0.9905784964561462
+      },
+      "ViT-B-16__datacomp_xl_s13b_b90k vs ViT-L-14__openai": {
+        "diff": 3.8344662135145944,
+        "se_fixed": 0.41654457387844074,
+        "se_resampled": 0.4386079013347626,
+        "ratio": 1.0529675065765243,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 1.166324806859634,
+        "mde_resampled": 1.228102123737335
+      },
+      "ViT-B-16__dfn2b vs ViT-B-16__laion2b_s34b_b88k": {
+        "diff": 1.0315873650539784,
+        "se_fixed": 0.341815846738557,
+        "se_resampled": 0.36371278762817383,
+        "ratio": 1.0640606370317436,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 0.9570843708679596,
+        "mde_resampled": 1.0183958053588866
+      },
+      "ViT-B-16__dfn2b vs ViT-B-16__laion400m_e31": {
+        "diff": 5.041983206717313,
+        "se_fixed": 0.35737859379736675,
+        "se_resampled": 0.3771126866340637,
+        "ratio": 1.0552190119363618,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 1.0006600626326267,
+        "mde_resampled": 1.0559155225753782
+      },
+      "ViT-B-16__dfn2b vs ViT-B-16__laion400m_e32": {
+        "diff": 5.053978408636546,
+        "se_fixed": 0.357056012332973,
+        "se_resampled": 0.3734190762042999,
+        "ratio": 1.045827722559304,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 0.9997568345323243,
+        "mde_resampled": 1.0455734133720398
+      },
+      "ViT-B-16__dfn2b vs ViT-B-16__openai": {
+        "diff": 12.966813274690123,
+        "se_fixed": 0.444444793165443,
+        "se_resampled": 0.47020062804222107,
+        "ratio": 1.057950583003434,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 1.2444454208632403,
+        "mde_resampled": 1.316561758518219
+      },
+      "ViT-B-16__dfn2b vs ViT-B-32__laion2b_e16": {
+        "diff": 4.250299880047981,
+        "se_fixed": 0.36112955867498353,
+        "se_resampled": 0.38950857520103455,
+        "ratio": 1.0785840312550878,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 1.0111627642899539,
+        "mde_resampled": 1.0906240105628966
+      },
+      "ViT-B-16__dfn2b vs ViT-B-32__laion2b_s34b_b79k": {
+        "diff": 4.018392642942823,
+        "se_fixed": 0.3549668462239893,
+        "se_resampled": 0.3757617175579071,
+        "ratio": 1.0585825734293957,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 0.99390716942717,
+        "mde_resampled": 1.0521328091621398
+      },
+      "ViT-B-16__dfn2b vs ViT-B-32__laion400m_e31": {
+        "diff": 9.156337465013994,
+        "se_fixed": 0.3836977571028719,
+        "se_resampled": 0.41673895716667175,
+        "ratio": 1.0861125702513328,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 1.0743537198880413,
+        "mde_resampled": 1.1668690800666808
+      },
+      "ViT-B-16__dfn2b vs ViT-B-32__laion400m_e32": {
+        "diff": 9.06437425029988,
+        "se_fixed": 0.3853522405600509,
+        "se_resampled": 0.4149529039859772,
+        "ratio": 1.076814561614865,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 1.0789862735681424,
+        "mde_resampled": 1.161868131160736
+      },
+      "ViT-B-16__dfn2b vs ViT-B-32__openai": {
+        "diff": 13.118752499000399,
+        "se_fixed": 0.437291996124895,
+        "se_resampled": 0.4476158618927002,
+        "ratio": 1.0236086318965156,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 1.224417589149706,
+        "mde_resampled": 1.2533244132995605
+      },
+      "ViT-B-16__dfn2b vs ViT-L-14__datacomp_xl_s13b_b90k": {
+        "diff": -2.3630547780887645,
+        "se_fixed": 0.3661295540389097,
+        "se_resampled": 0.3795064389705658,
+        "ratio": 1.0365359332074966,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 1.025162751308947,
+        "mde_resampled": 1.0626180291175842
+      },
+      "ViT-B-16__dfn2b vs ViT-L-14__openai": {
+        "diff": 7.0531787285085965,
+        "se_fixed": 0.44543495288535234,
+        "se_resampled": 0.45734620094299316,
+        "ratio": 1.0267407126012102,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 1.2472178680789865,
+        "mde_resampled": 1.2805693626403807
+      },
+      "ViT-B-16__laion2b_s34b_b88k vs ViT-B-16__laion400m_e31": {
+        "diff": 4.0103958416633345,
+        "se_fixed": 0.33864281915344274,
+        "se_resampled": 0.3616373538970947,
+        "ratio": 1.0679020296403596,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 0.9481998936296396,
+        "mde_resampled": 1.0125845909118651
+      },
+      "ViT-B-16__laion2b_s34b_b88k vs ViT-B-16__laion400m_e32": {
+        "diff": 4.022391043582567,
+        "se_fixed": 0.33878150549681557,
+        "se_resampled": 0.3604211211204529,
+        "ratio": 1.0638748434389984,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 0.9485882153910835,
+        "mde_resampled": 1.009179139137268
+      },
+      "ViT-B-16__laion2b_s34b_b88k vs ViT-B-16__openai": {
+        "diff": 11.935225909636145,
+        "se_fixed": 0.42465788838078394,
+        "se_resampled": 0.44453245401382446,
+        "ratio": 1.0468013574617017,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 1.1890420874661949,
+        "mde_resampled": 1.2446908712387084
+      },
+      "ViT-B-16__laion2b_s34b_b88k vs ViT-B-32__laion2b_e16": {
+        "diff": 3.2187125149940026,
+        "se_fixed": 0.34193292304105416,
+        "se_resampled": 0.369038850069046,
+        "ratio": 1.0792726444324794,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 0.9574121845149516,
+        "mde_resampled": 1.0333087801933287
+      },
+      "ViT-B-16__laion2b_s34b_b88k vs ViT-B-32__laion2b_s34b_b79k": {
+        "diff": 2.9868052778888443,
+        "se_fixed": 0.34634772668006264,
+        "se_resampled": 0.35590970516204834,
+        "ratio": 1.0276080301540957,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 0.9697736347041753,
+        "mde_resampled": 0.9965471744537353
+      },
+      "ViT-B-16__laion2b_s34b_b88k vs ViT-B-32__laion400m_e31": {
+        "diff": 8.124750099960016,
+        "se_fixed": 0.3709034997204703,
+        "se_resampled": 0.39160290360450745,
+        "ratio": 1.0558080576204785,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 1.0385297992173168,
+        "mde_resampled": 1.0964881300926208
+      },
+      "ViT-B-16__laion2b_s34b_b88k vs ViT-B-32__laion400m_e32": {
+        "diff": 8.032786885245901,
+        "se_fixed": 0.3712750889627,
+        "se_resampled": 0.3916644752025604,
+        "ratio": 1.0549171944092075,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 1.03957024909556,
+        "mde_resampled": 1.096660530567169
+      },
+      "ViT-B-16__laion2b_s34b_b88k vs ViT-B-32__openai": {
+        "diff": 12.08716513394642,
+        "se_fixed": 0.416775957400757,
+        "se_resampled": 0.42414727807044983,
+        "ratio": 1.017686530469906,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 1.1669726807221195,
+        "mde_resampled": 1.1876123785972594
+      },
+      "ViT-B-16__laion2b_s34b_b88k vs ViT-L-14__datacomp_xl_s13b_b90k": {
+        "diff": -3.3946421431427427,
+        "se_fixed": 0.3502358129262465,
+        "se_resampled": 0.3711041808128357,
+        "ratio": 1.0595837636140988,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 0.9806602761934902,
+        "mde_resampled": 1.03909170627594
+      },
+      "ViT-B-16__laion2b_s34b_b88k vs ViT-L-14__openai": {
+        "diff": 6.021591363454618,
+        "se_fixed": 0.42342804964944986,
+        "se_resampled": 0.4386252760887146,
+        "ratio": 1.0358909298801682,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 1.1855985390184596,
+        "mde_resampled": 1.2281507730484007
+      },
+      "ViT-B-16__laion400m_e31 vs ViT-B-16__laion400m_e32": {
+        "diff": 0.011995201919232307,
+        "se_fixed": 0.07722950595147904,
+        "se_resampled": 0.09649895876646042,
+        "ratio": 1.2495089483945139,
+        "sig_fixed": false,
+        "sig_resampled": false,
+        "mde_fixed": 0.2162426166641413,
+        "mde_resampled": 0.27019708454608915
+      },
+      "ViT-B-16__laion400m_e31 vs ViT-B-16__openai": {
+        "diff": 7.9248300679728105,
+        "se_fixed": 0.42079847176986523,
+        "se_resampled": 0.45335400104522705,
+        "ratio": 1.077366082482273,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 1.1782357209556227,
+        "mde_resampled": 1.2693912029266357
+      },
+      "ViT-B-16__laion400m_e31 vs ViT-B-32__laion2b_e16": {
+        "diff": -0.7916833266693323,
+        "se_fixed": 0.34006395974530873,
+        "se_resampled": 0.3777192533016205,
+        "ratio": 1.1107300332105576,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 0.9521790872868644,
+        "mde_resampled": 1.0576139092445374
+      },
+      "ViT-B-16__laion400m_e31 vs ViT-B-32__laion2b_s34b_b79k": {
+        "diff": -1.0235905637744902,
+        "se_fixed": 0.3420959518749611,
+        "se_resampled": 0.36894068121910095,
+        "ratio": 1.0784713446534784,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 0.957868665249891,
+        "mde_resampled": 1.0330339074134827
+      },
+      "ViT-B-16__laion400m_e31 vs ViT-B-32__laion400m_e31": {
+        "diff": 4.114354258296681,
+        "se_fixed": 0.35029651734218265,
+        "se_resampled": 0.3881392180919647,
+        "ratio": 1.108030479540326,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 0.9808302485581113,
+        "mde_resampled": 1.0867898106575011
+      },
+      "ViT-B-16__laion400m_e31 vs ViT-B-32__laion400m_e32": {
+        "diff": 4.022391043582567,
+        "se_fixed": 0.3504832251680861,
+        "se_resampled": 0.38561075925827026,
+        "ratio": 1.1002260067463645,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 0.981353030470641,
+        "mde_resampled": 1.0797101259231567
+      },
+      "ViT-B-16__laion400m_e31 vs ViT-B-32__openai": {
+        "diff": 8.076769292283087,
+        "se_fixed": 0.404632835726788,
+        "se_resampled": 0.42372000217437744,
+        "ratio": 1.0471715707730582,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 1.1329719400350062,
+        "mde_resampled": 1.1864160060882567
+      },
+      "ViT-B-16__laion400m_e31 vs ViT-L-14__datacomp_xl_s13b_b90k": {
+        "diff": -7.405037984806078,
+        "se_fixed": 0.3721382396675426,
+        "se_resampled": 0.3904600739479065,
+        "ratio": 1.0492339467632568,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 1.0419870710691193,
+        "mde_resampled": 1.093288207054138
+      },
+      "ViT-B-16__laion400m_e31 vs ViT-L-14__openai": {
+        "diff": 2.0111955217912834,
+        "se_fixed": 0.41963488745752603,
+        "se_resampled": 0.45257455110549927,
+        "ratio": 1.0784960083932662,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 1.174977684881073,
+        "mde_resampled": 1.2672087430953978
+      },
+      "ViT-B-16__laion400m_e32 vs ViT-B-16__openai": {
+        "diff": 7.912834866053578,
+        "se_fixed": 0.4216188236961859,
+        "se_resampled": 0.45561912655830383,
+        "ratio": 1.0806422791184915,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 1.1805327063493205,
+        "mde_resampled": 1.2757335543632506
+      },
+      "ViT-B-16__laion400m_e32 vs ViT-B-32__laion2b_e16": {
+        "diff": -0.8036785285885646,
+        "se_fixed": 0.33895184400873446,
+        "se_resampled": 0.3718481957912445,
+        "ratio": 1.097053172490374,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 0.9490651632244564,
+        "mde_resampled": 1.0411749482154846
+      },
+      "ViT-B-16__laion400m_e32 vs ViT-B-32__laion2b_s34b_b79k": {
+        "diff": -1.0355857656937224,
+        "se_fixed": 0.3438840861061414,
+        "se_resampled": 0.3676021099090576,
+        "ratio": 1.068970984006499,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 0.9628754410971959,
+        "mde_resampled": 1.0292859077453613
+      },
+      "ViT-B-16__laion400m_e32 vs ViT-B-32__laion400m_e31": {
+        "diff": 4.102359056377449,
+        "se_fixed": 0.35061929787143326,
+        "se_resampled": 0.3885336220264435,
+        "ratio": 1.1081353034050991,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 0.981734034040013,
+        "mde_resampled": 1.0878941416740417
+      },
+      "ViT-B-16__laion400m_e32 vs ViT-B-32__laion400m_e32": {
+        "diff": 4.0103958416633345,
+        "se_fixed": 0.3510330942968552,
+        "se_resampled": 0.38632652163505554,
+        "ratio": 1.1005415953982791,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 0.9828926640311945,
+        "mde_resampled": 1.0817142605781553
+      },
+      "ViT-B-16__laion400m_e32 vs ViT-B-32__openai": {
+        "diff": 8.064774090363855,
+        "se_fixed": 0.4054472388159649,
+        "se_resampled": 0.42227795720100403,
+        "ratio": 1.0415114884841494,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 1.1352522686847015,
+        "mde_resampled": 1.182378280162811
+      },
+      "ViT-B-16__laion400m_e32 vs ViT-L-14__datacomp_xl_s13b_b90k": {
+        "diff": -7.41703318672531,
+        "se_fixed": 0.3725017107207786,
+        "se_resampled": 0.38917267322540283,
+        "ratio": 1.0447540562226318,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 1.04300479001818,
+        "mde_resampled": 1.0896834850311279
+      },
+      "ViT-B-16__laion400m_e32 vs ViT-L-14__openai": {
+        "diff": 1.9992003198720512,
+        "se_fixed": 0.4210340992203563,
+        "se_resampled": 0.44860953092575073,
+        "ratio": 1.0654945329997187,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 1.1788954778169976,
+        "mde_resampled": 1.256106686592102
+      },
+      "ViT-B-16__openai vs ViT-B-32__laion2b_e16": {
+        "diff": -8.716513394642144,
+        "se_fixed": 0.4316402261392606,
+        "se_resampled": 0.4677909314632416,
+        "ratio": 1.0837519376896945,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 1.2085926331899297,
+        "mde_resampled": 1.3098146080970763
+      },
+      "ViT-B-16__openai vs ViT-B-32__laion2b_s34b_b79k": {
+        "diff": -8.9484206317473,
+        "se_fixed": 0.42553157497132693,
+        "se_resampled": 0.4548739194869995,
+        "ratio": 1.0689545646939353,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 1.1914884099197154,
+        "mde_resampled": 1.2736469745635985
+      },
+      "ViT-B-16__openai vs ViT-B-32__laion400m_e31": {
+        "diff": -3.8104758096761295,
+        "se_fixed": 0.43187881283093815,
+        "se_resampled": 0.4590173363685608,
+        "ratio": 1.06283828410042,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 1.2092606759266267,
+        "mde_resampled": 1.2852485418319701
+      },
+      "ViT-B-16__openai vs ViT-B-32__laion400m_e32": {
+        "diff": -3.902439024390244,
+        "se_fixed": 0.4307344079854338,
+        "se_resampled": 0.4599817991256714,
+        "ratio": 1.06790121847249,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 1.2060563423592146,
+        "mde_resampled": 1.2879490375518798
+      },
+      "ViT-B-16__openai vs ViT-B-32__openai": {
+        "diff": 0.1519392243102759,
+        "se_fixed": 0.3694456367613077,
+        "se_resampled": 0.40285688638687134,
+        "ratio": 1.0904361732850836,
+        "sig_fixed": false,
+        "sig_resampled": false,
+        "mde_fixed": 1.0344477829316616,
+        "mde_resampled": 1.1279992818832396
+      },
+      "ViT-B-16__openai vs ViT-L-14__datacomp_xl_s13b_b90k": {
+        "diff": -15.329868052778888,
+        "se_fixed": 0.42345607096854376,
+        "se_resampled": 0.4410707950592041,
+        "ratio": 1.0415975240368411,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 1.1856769987119224,
+        "mde_resampled": 1.2349982261657715
+      },
+      "ViT-B-16__openai vs ViT-L-14__openai": {
+        "diff": -5.913634546181528,
+        "se_fixed": 0.38874496230646927,
+        "se_resampled": 0.4142005443572998,
+        "ratio": 1.0654814454695427,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 1.088485894458114,
+        "mde_resampled": 1.1597615242004393
+      },
+      "ViT-B-32__laion2b_e16 vs ViT-B-32__laion2b_s34b_b79k": {
+        "diff": -0.23190723710515793,
+        "se_fixed": 0.3081755858038637,
+        "se_resampled": 0.3405824899673462,
+        "ratio": 1.1051572728545331,
+        "sig_fixed": false,
+        "sig_resampled": false,
+        "mde_fixed": 0.8628916402508184,
+        "mde_resampled": 0.9536309719085693
+      },
+      "ViT-B-32__laion2b_e16 vs ViT-B-32__laion400m_e31": {
+        "diff": 4.906037584966014,
+        "se_fixed": 0.34043775315892627,
+        "se_resampled": 0.3781651258468628,
+        "ratio": 1.1108201788369938,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 0.9532257088449935,
+        "mde_resampled": 1.0588623523712157
+      },
+      "ViT-B-32__laion2b_e16 vs ViT-B-32__laion400m_e32": {
+        "diff": 4.814074370251899,
+        "se_fixed": 0.34123493418997913,
+        "se_resampled": 0.37875717878341675,
+        "ratio": 1.109960150130899,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 0.9554578157319416,
+        "mde_resampled": 1.0605201005935667
+      },
+      "ViT-B-32__laion2b_e16 vs ViT-B-32__openai": {
+        "diff": 8.86845261895242,
+        "se_fixed": 0.3998051000012314,
+        "se_resampled": 0.41909512877464294,
+        "ratio": 1.0482485810544993,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 1.1194542800034477,
+        "mde_resampled": 1.173466360569
+      },
+      "ViT-B-32__laion2b_e16 vs ViT-L-14__datacomp_xl_s13b_b90k": {
+        "diff": -6.613354658136745,
+        "se_fixed": 0.3848056460260306,
+        "se_resampled": 0.4034869074821472,
+        "ratio": 1.0485472644412626,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 1.0774558088728856,
+        "mde_resampled": 1.129763340950012
+      },
+      "ViT-B-32__laion2b_e16 vs ViT-L-14__openai": {
+        "diff": 2.8028788484606157,
+        "se_fixed": 0.4361152593792102,
+        "se_resampled": 0.4540359079837799,
+        "ratio": 1.0410915422452287,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 1.2211227262617885,
+        "mde_resampled": 1.2713005423545836
+      },
+      "ViT-B-32__laion2b_s34b_b79k vs ViT-B-32__laion400m_e31": {
+        "diff": 5.137944822071171,
+        "se_fixed": 0.35100124118574644,
+        "se_resampled": 0.378996878862381,
+        "ratio": 1.0797593694599488,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 0.9828034753200899,
+        "mde_resampled": 1.0611912608146667
+      },
+      "ViT-B-32__laion2b_s34b_b79k vs ViT-B-32__laion400m_e32": {
+        "diff": 5.045981607357057,
+        "se_fixed": 0.3509217252120595,
+        "se_resampled": 0.377054899930954,
+        "ratio": 1.0744700964384648,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 0.9825808305937666,
+        "mde_resampled": 1.055753719806671
+      },
+      "ViT-B-32__laion2b_s34b_b79k vs ViT-B-32__openai": {
+        "diff": 9.100359856057578,
+        "se_fixed": 0.40067833447623674,
+        "se_resampled": 0.41917338967323303,
+        "ratio": 1.0461593592804883,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 1.1218993365334629,
+        "mde_resampled": 1.1736854910850525
+      },
+      "ViT-B-32__laion2b_s34b_b79k vs ViT-L-14__datacomp_xl_s13b_b90k": {
+        "diff": -6.381447421031587,
+        "se_fixed": 0.3806645281698616,
+        "se_resampled": 0.38957086205482483,
+        "ratio": 1.023396805391305,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 1.0658606788756124,
+        "mde_resampled": 1.0907984137535094
+      },
+      "ViT-B-32__laion2b_s34b_b79k vs ViT-L-14__openai": {
+        "diff": 3.0347860855657736,
+        "se_fixed": 0.43370673355193534,
+        "se_resampled": 0.44990336894989014,
+        "ratio": 1.0373446712835397,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 1.2143788539454188,
+        "mde_resampled": 1.2597294330596922
+      },
+      "ViT-B-32__laion400m_e31 vs ViT-B-32__laion400m_e32": {
+        "diff": -0.09196321471411435,
+        "se_fixed": 0.08125519593848525,
+        "se_resampled": 0.09771548211574554,
+        "ratio": 1.2025751828808788,
+        "sig_fixed": false,
+        "sig_resampled": false,
+        "mde_fixed": 0.2275145486277587,
+        "mde_resampled": 0.2736033499240875
+      },
+      "ViT-B-32__laion400m_e31 vs ViT-B-32__openai": {
+        "diff": 3.9624150339864053,
+        "se_fixed": 0.3960750428690642,
+        "se_resampled": 0.42629069089889526,
+        "ratio": 1.0762876848057803,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 1.1090101200333797,
+        "mde_resampled": 1.1936139345169066
+      },
+      "ViT-B-32__laion400m_e31 vs ViT-L-14__datacomp_xl_s13b_b90k": {
+        "diff": -11.519392243102759,
+        "se_fixed": 0.40523419595088955,
+        "se_resampled": 0.4402395188808441,
+        "ratio": 1.0863829441832122,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 1.1346557486624906,
+        "mde_resampled": 1.2326706528663633
+      },
+      "ViT-B-32__laion400m_e31 vs ViT-L-14__openai": {
+        "diff": -2.1031587365053976,
+        "se_fixed": 0.44321655638576535,
+        "se_resampled": 0.4648384153842926,
+        "ratio": 1.0487839605425482,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 1.241006357880143,
+        "mde_resampled": 1.3015475630760192
+      },
+      "ViT-B-32__laion400m_e32 vs ViT-B-32__openai": {
+        "diff": 4.0543782487005195,
+        "se_fixed": 0.39522517335064455,
+        "se_resampled": 0.4272726774215698,
+        "ratio": 1.081086697487492,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 1.1066304853818048,
+        "mde_resampled": 1.1963634967803953
+      },
+      "ViT-B-32__laion400m_e32 vs ViT-L-14__datacomp_xl_s13b_b90k": {
+        "diff": -11.427429028388644,
+        "se_fixed": 0.4066308208031544,
+        "se_resampled": 0.44054102897644043,
+        "ratio": 1.0833931085359159,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 1.1385662982488323,
+        "mde_resampled": 1.233514881134033
+      },
+      "ViT-B-32__laion400m_e32 vs ViT-L-14__openai": {
+        "diff": -2.0111955217912834,
+        "se_fixed": 0.44382296286229433,
+        "se_resampled": 0.4664255678653717,
+        "ratio": 1.0509270742940138,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 1.2427042960144241,
+        "mde_resampled": 1.3059915900230408
+      },
+      "ViT-B-32__openai vs ViT-L-14__datacomp_xl_s13b_b90k": {
+        "diff": -15.481807277089164,
+        "se_fixed": 0.43671386311134786,
+        "se_resampled": 0.4510263204574585,
+        "ratio": 1.032773077648926,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 1.2227988167117738,
+        "mde_resampled": 1.2628736972808836
+      },
+      "ViT-B-32__openai vs ViT-L-14__openai": {
+        "diff": -6.065573770491803,
+        "se_fixed": 0.4134363540059544,
+        "se_resampled": 0.4427947402000427,
+        "ratio": 1.0710106547467897,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 1.1576217912166722,
+        "mde_resampled": 1.2398252725601195
+      },
+      "ViT-L-14__datacomp_xl_s13b_b90k vs ViT-L-14__openai": {
+        "diff": 9.416233506597361,
+        "se_fixed": 0.39913500533048024,
+        "se_resampled": 0.4249846935272217,
+        "ratio": 1.0647642723677873,
+        "sig_fixed": true,
+        "sig_resampled": true,
+        "mde_fixed": 1.1175780149253447,
+        "mde_resampled": 1.1899571418762207
+      }
+    },
+    "summary": {
+      "ratio_median": 1.0549486173781337,
+      "ratio_range": [
+        0.9926668625146431,
+        1.2495089483945139
+      ],
+      "mde_fixed_median": 1.0743779884123317,
+      "mde_resampled_median": 1.1288813114166258,
+      "verdict_changes": 0
+    }
+  }
+}
