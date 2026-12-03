@@ -5,7 +5,7 @@ The final system (entry 5) has three stages. The code is in `baseline/`; the con
 
 Running example (synthetic, written in the dataset's style and checked against it):
 
-> A signaling bus turns left while an adult pedestrian walks.
+> A signaling bus turns left while an adult pedestrian crosses the road.
 
 | Step | What the example becomes |
 | --- | --- |

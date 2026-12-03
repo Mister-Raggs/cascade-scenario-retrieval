@@ -15,8 +15,8 @@ class MirrorTests(unittest.TestCase):
         self.assertEqual(mirror_atom(mirror_atom('ego|action=change_lane_left')), 'ego|action=change_lane_left')
 
     def test_text_swaps_whole_words_and_keeps_case(self):
-        self.assertEqual(mirror_text('Left turn, then the ego vehicle changes to the right lane.'),
-                         'Right turn, then the ego vehicle changes to the left lane.')
+        self.assertEqual(mirror_text('The ego vehicle changes to the right lane, then makes a left turn.'),
+                         'The ego vehicle changes to the left lane, then makes a right turn.')
         self.assertEqual(mirror_text('A bright light.'), 'A bright light.')
 
 

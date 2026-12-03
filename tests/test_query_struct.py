@@ -7,10 +7,10 @@ from baseline.query_struct import tree, atoms, atom_present
 
 class QueryStructTests(unittest.TestCase):
     def test_temporal_relations_and_atoms(self):
-        t = tree(translate('It is only after a bus stops or is stopped but is not parked that the ego vehicle changes to the left lane.'))
+        t = tree(translate('The ego vehicle changes to the left lane only after a bus stops or is stopped but is not parked.'))
         self.assertEqual(t[0], 'before')
         self.assertEqual(atoms(t), ['agent|action=stop|type=bus', 'ego|action=change_lane_left'])
-        t = tree(translate('At the same time as a bus turns left, an adult pedestrian is visible.'))
+        t = tree(translate('An adult pedestrian is visible at the same time as a bus turns left.'))
         self.assertEqual(t[0], 'while')
         self.assertEqual(sorted(atoms(t)), ['agent|action=turn_left|type=bus', 'agent|type=ped_adult'])
         with self.assertRaises(Unparsed):

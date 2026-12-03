@@ -3,15 +3,15 @@
 Text-to-video retrieval for driving scenarios, built for the AV Causal Scenario Retrieval Challenge (NeurIPS 2026 World
 Models in Physical AI workshop). Given a plain-English description such as
 
-> A signaling bus turns left while an adult pedestrian walks.
+> A signaling bus turns left while an adult pedestrian crosses the road.
 
 the system ranks dashcam clips so that the ones matching every part of it (who, what, which qualifier, and in which
 order) come first. The final entry scored **0.434 R-Precision** on the hidden test set, up from 0.243 for the first entry and 0.264 for the organizers' baseline.
 
 ## How it works
 
-1. **Parse.** Regular-expression rules turn each query into yes/no facts ("atoms": a bus turns left, an adult
-   pedestrian walks) joined by temporal relations, plus qualifiers ("properties": the bus is signaling).
+1. **Parse.** Regular-expression rules turn each query into yes/no facts ("atoms": a bus turning left, an adult
+   pedestrian walking) joined by temporal relations, plus qualifiers ("properties": the bus is signaling).
 2. **Ask.** A LoRA-fine-tuned Qwen3.8-27B answers every fact for every clip from 32 frames. Each clip's video prefix is
    encoded once and shared by all of its questions, and the answer is read as yes-minus-no log-odds without generating
    text.

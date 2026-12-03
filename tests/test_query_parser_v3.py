@@ -24,7 +24,7 @@ class ParserV3Tests(unittest.TestCase):
     def test_new_frames_map_to_cause_before_effect(self):
         cases = {
             'A car turns right; some time afterward, the ego vehicle stops.': ['agent|action=turn_right|type=car', 'ego|action=stop'],
-            'Because a bus turns left, the ego vehicle yields.': ['agent|action=turn_left|type=bus', 'ego|action=yield'],
+            'Because a bus turns left, a road user yields.': ['agent|action=turn_left|type=bus', 'agent|action=yield'],
             'A bus turns left; consequently, the ego vehicle stops.': ['agent|action=turn_left|type=bus', 'ego|action=stop'],
             'It is because a stop sign is present that a road user yields.': ['agent|action=yield', 'obj|type=stop_sign'],
             'Here, a bus is decelerating.': ['agent|action=decel|type=bus'],
@@ -32,7 +32,7 @@ class ParserV3Tests(unittest.TestCase):
         for text, want in cases.items():
             self.assertIsNone(parsed(v2, text), text)
             self.assertEqual(parsed(v3, text), want, text)
-        self.assertEqual(v3('Because a bus turns left, the ego vehicle yields.'), v2('After a bus turns left, the ego vehicle yields.'))
+        self.assertEqual(v3('Because a bus turns left, a road user yields.'), v2('After a bus turns left, a road user yields.'))
 
     def test_still_unparsed_stays_unparsed(self):
         with self.assertRaises(Unparsed):
